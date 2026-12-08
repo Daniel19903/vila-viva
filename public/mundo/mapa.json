@@ -1,0 +1,239 @@
+{
+  "tamanho": 160,
+  "casas": [
+    {
+      "id": "casa-1",
+      "tipo": "casa",
+      "nome": "Casa 1",
+      "modelo": "casa_creme",
+      "x": -50,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-2",
+      "tipo": "casa",
+      "nome": "Casa 2",
+      "modelo": "casa_azul",
+      "x": -40,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-3",
+      "tipo": "casa",
+      "nome": "Casa 3",
+      "modelo": "casa_rosa",
+      "x": 10,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-4",
+      "tipo": "casa",
+      "nome": "Casa 4",
+      "modelo": "casa_verde",
+      "x": 20,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-5",
+      "tipo": "casa",
+      "nome": "Casa 5",
+      "modelo": "casa_creme",
+      "x": 40,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-6",
+      "tipo": "casa",
+      "nome": "Casa 6",
+      "modelo": "casa_azul",
+      "x": 50,
+      "z": -41,
+      "rot": 0
+    },
+    {
+      "id": "casa-7",
+      "tipo": "casa",
+      "nome": "Casa 7",
+      "modelo": "casa_rosa",
+      "x": -50,
+      "z": -19,
+      "rot": 3.1416
+    },
+    {
+      "id": "casa-8",
+      "tipo": "casa",
+      "nome": "Casa 8",
+      "modelo": "casa_verde",
+      "x": -40,
+      "z": -19,
+      "rot": 3.1416
+    },
+    {
+      "id": "casa-9",
+      "tipo": "casa",
+      "nome": "Casa 9",
+      "modelo": "casa_creme",
+      "x": -20,
+      "z": -19,
+      "rot": 3.1416
+    },
+    {
+      "id": "casa-10",
+      "tipo": "casa",
+      "nome": "Casa 10",
+      "modelo": "casa_azul",
+      "x": -10,
+      "z": -19,
+      "rot": 3.1416
+    },
+    {
+      "id": "barbearia-tonho",
+      "tipo": "loja",
+      "nome": "Barbearia do Tonho",
+      "modelo": "loja_barbearia",
+      "x": -50,
+      "z": 19,
+      "rot": 0
+    },
+    {
+      "id": "papelaria-lia",
+      "tipo": "loja",
+      "nome": "Papelaria da Lia",
+      "modelo": "loja_papelaria",
+      "x": -40,
+      "z": 19,
+      "rot": 0
+    },
+    {
+      "id": "floricultura-rosa",
+      "tipo": "loja",
+      "nome": "Floricultura da Rosa",
+      "modelo": "loja_floricultura",
+      "x": -50,
+      "z": 11,
+      "rot": 3.1416
+    },
+    {
+      "id": "sorveteria-lu",
+      "tipo": "loja",
+      "nome": "Sorveteria da Lu",
+      "modelo": "loja_sorvete",
+      "x": -40,
+      "z": 11,
+      "rot": 3.1416
+    },
+    {
+      "id": "hortifruti-maria",
+      "tipo": "loja",
+      "nome": "Hortifruti da Maria",
+      "modelo": "loja_hortifruti",
+      "x": -20,
+      "z": 19,
+      "rot": 0
+    },
+    {
+      "id": "boutique-bia",
+      "tipo": "loja",
+      "nome": "Boutique da Bia",
+      "modelo": "loja_boutique",
+      "x": -10,
+      "z": 19,
+      "rot": 0
+    },
+    {
+      "id": "livraria-edu",
+      "tipo": "loja",
+      "nome": "Livraria do Edu",
+      "modelo": "loja_livraria",
+      "x": -20,
+      "z": 11,
+      "rot": 3.1416
+    },
+    {
+      "id": "pizzaria-nino",
+      "tipo": "loja",
+      "nome": "Pizzaria do Nino",
+      "modelo": "loja_pizzaria",
+      "x": -10,
+      "z": 11,
+      "rot": 3.1416
+    },
+    {
+      "id": "farmacia-bem-estar",
+      "tipo": "loja",
+      "nome": "Farmácia Bem-Estar",
+      "modelo": "loja_farmacia",
+      "x": -50,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "padaria-ana",
+      "tipo": "loja",
+      "nome": "Padaria da Ana",
+      "modelo": "loja_padaria",
+      "x": -40,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "mercado-seu-ze",
+      "tipo": "loja",
+      "nome": "Mercado do Seu Zé",
+      "modelo": "loja_mercado",
+      "x": -20,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "atelie-julia",
+      "tipo": "loja",
+      "nome": "Ateliê da Júlia",
+      "modelo": "loja_atelie",
+      "x": -10,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "artesanato-luna",
+      "tipo": "loja",
+      "nome": "Artesanato da Luna",
+      "modelo": "loja_artesanato",
+      "x": 10,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "cafe-joao",
+      "tipo": "loja",
+      "nome": "Café do João",
+      "modelo": "loja_cafe",
+      "x": 20,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "oficina-tech-rafa",
+      "tipo": "loja",
+      "nome": "Oficina Tech do Rafa",
+      "modelo": "loja_tech",
+      "x": 40,
+      "z": 41,
+      "rot": 3.1416
+    },
+    {
+      "id": "centro-oportunidades",
+      "tipo": "loja",
+      "nome": "Centro de Oportunidades",
+      "modelo": "loja_oportunidades",
+      "x": 50,
+      "z": 41,
+      "rot": 3.1416
+    }
+  ]
+}
